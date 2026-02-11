@@ -3,5 +3,7 @@ fun main(){
 
     val soma = listaPrecos.sum()
 
-    println("O total da compra é R$$soma")
+    val somaFormatada = String.format("%.2f", soma)
+
+    println("O total da compra é R$$somaFormatada")
 }

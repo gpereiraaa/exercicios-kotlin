@@ -1,15 +1,17 @@
+import model.ContaBancaria
+
 fun main() {
 
-    val funcionario = Gerente()
-    funcionario.funcionario()
+//    val funcionario = Gerente()
+//    funcionario.funcionario()
 
 
-//    val conta = ContaBancaria()
-//
-//    conta.depositar(300.0)
-//
-//    conta.consultarSaldo()
-//    conta.saque(200.0)
+    val conta = ContaBancaria()
+
+    conta.depositar(300.0)
+
+    conta.consultarSaldo()
+    conta.saque(200.0)
 }
 
 

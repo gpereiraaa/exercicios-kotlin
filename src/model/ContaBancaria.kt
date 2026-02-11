@@ -1,3 +1,5 @@
+package model
+
 open class ContaBancaria {
 
     val nomeTitular = "Gustavo Pereira"

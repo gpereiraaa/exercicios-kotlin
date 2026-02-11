@@ -1,17 +1,22 @@
-//fun main(){
-//    val produtos = mapOf(
-//        "Batata" to 5.99,
-//        "Arroz" to 15.99
-//    )
-//
-//    var contador = 0
-//    var maior = 0
-//
-//    while (contador < produtos.size) {
-//        if (produtos > maior) {
-//            maior = produtos[contador]
-//        }
-//        contador++
-//    }
-//
-//}
+import model.Produto
+
+fun main(){
+    
+    val produto2 = Produto("Mouse",30.0f)
+    val produto3 = Produto("Notebook",1000.0f)
+
+    val listaProdutos = listOf(
+        Produto("Teclado",100.0f),
+        produto2,
+        produto3)
+
+    val produtoMaisCaro: Produto = listaProdutos.reduce {
+        maisCaro, produto ->
+        if (produto.preco > maisCaro.preco)
+            produto
+        else
+            maisCaro
+    }
+
+    println(produtoMaisCaro.nome)
+}
